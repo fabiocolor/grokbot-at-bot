@@ -68,4 +68,8 @@ After launch, report the exact machine and project used.
 
 Grok Bot cannot configure the webhook on its own. After creating the intake routine, copy its webhook URL and Authorization value into `~/.config/grokbot/webhook.env` on each machine, by hand or with an agent on that machine.
 
-MIT license. Issues and PRs welcome.
+## Support
+
+@bot is free and open source. Developing it is not free, though: inference, AI subscriptions and compute all cost money. If it is useful to you, you can support the work on [Ko-fi](https://ko-fi.com/fabiocolor) or [PayPal](https://paypal.me/fabiocolor). Any help is welcome, and thank you. Issues and PRs welcome.
+
+MIT license.
